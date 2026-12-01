@@ -1,0 +1,12 @@
+Draft a pdf teaser memo from the dataroom. Cover:
+1. Business overview: what they do, customers, revenue model, top customer share.
+2. Ownership and management: who owns it (sponsor or founder), their equity at stake and support, and key-person risk.
+3. EBITDA: reported vs. adjusted, with every add-back and its support.
+4. Financials: revenue, margins, cash flow (LTM and projected).
+5. Capital structure: existing debt, terms, maturities, liens.
+6. Debt capacity: leverage, fixed charge coverage, liquidity, and a downside case.
+7. Covenants: proposed tests and headroom against the plan.
+8. Key risks and mitigants.
+9. Recommendation: go or no go, size, pricing.
+
+<path to the data room>

@@ -1,0 +1,29 @@
+Build an Excel workbook (.xlsx) that spreads and analyzes this dataroom for a lower middle market credit underwriting.
+
+Dataroom: <path to the data room>
+Save the workbook as: <output folder>/Credit Model.xlsx
+
+Tabs, in this order:
+1. Sources: every file used, what it holds, and the period it covers.
+2. Income Statement: monthly actuals as given, plus annual and LTM totals. Revenue, COGS, gross profit, each operating expense line, EBITDA, net income.
+3. Balance Sheet: each period given. Cash, receivables, debt, equity and the other lines as given.
+4. Cash Flow: operating, investing, financing, free cash flow and monthly burn.
+5. EBITDA Bridge: reported EBITDA to adjusted EBITDA, one row per add-back, each with its source.
+6. Customers: revenue by customer by period, each customer's share of total, and top 1, top 5 and top 10 concentration.
+7. Cap Table: owners, share classes, fully diluted percentages, and liquidation preferences.
+8. Existing Debt: lender, facility, amount, rate, maturity, amortization, covenants and liens, as changed by each amendment.
+9. Projections: management's forecast as given.
+10. Credit Metrics: leverage, interest coverage, fixed charge coverage, liquidity and runway, for actuals and forecast.
+11. Downside Case: revenue and margin haircuts as labeled inputs, and the credit metrics that result.
+12. Open Items: every item a lender would need that the dataroom does not contain.
+
+Rules:
+- Enter source data as values. Build every total, ratio and metric as a live Excel formula that refers to those cells. Do not type in a computed result.
+- Every input row has a Source column: file name, and page (PDF) or sheet and cell (Excel).
+- If data is missing, write MISSING. Do not estimate it. The only assumptions allowed are the downside inputs, shaded and labeled as assumptions.
+- State the units in each tab header (USD, or USD thousands) and keep signs consistent.
+- Format it: frozen header rows, number formats, bold totals, inputs in blue font, formulas in black.
+- After you save, reopen the file and check that every formula refers to cells that exist and hold numbers, and that your totals tie to the totals in the source files. Fix anything that does not tie.
+- openpyxl is installed in python3's user site-packages (so do not run python3 with -I). Put scratch files in "<output folder>/_work".
+
+End with a short summary: the tabs, what ties to source, and what is missing.
